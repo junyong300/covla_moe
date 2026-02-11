@@ -1,0 +1,28 @@
+# Training outputs
+experiments/
+*.log
+*.out
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Data cache
+.cache/
+*.jsonl
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HuggingFace cache
+*.safetensors
+*.bin
+*.pt
